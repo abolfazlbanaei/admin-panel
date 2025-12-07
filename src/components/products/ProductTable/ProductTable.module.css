@@ -1,0 +1,26 @@
+.tableBox { background:transparent; padding:0; }
+.table {
+  width:100%;
+  border-collapse:collapse;
+  border-radius:10px;
+  overflow:hidden;
+  background:#fff;
+}
+.table thead th {
+  background:#eef2ff;
+  padding:14px 12px;
+  text-align:right;
+  font-weight:700;
+  color:#24303f;
+  border-bottom:1px solid #f0f3fb;
+}
+.table tbody td {
+  padding:14px 12px;
+  border-bottom:1px solid #f6f8fe;
+  color:#0f172a;
+}
+.nameCol { font-weight:600; color:#0b1220; }
+.actions button { margin-left:10px; border:none; cursor:pointer; background:transparent; font-size:16px; }
+.edit { color:#16a34a; }
+.del { color:#ef4444; }
+.id { font-family:monospace; color:#6b7280; font-size:13px; }

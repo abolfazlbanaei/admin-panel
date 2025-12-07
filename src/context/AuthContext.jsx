@@ -54,7 +54,6 @@ export function AuthProvider({ children }) {
   const login = (userData, tokenData) => {
     setUser(userData);
     setToken(tokenData);
-
     try {
       localStorage.setItem("user", JSON.stringify(userData));
       localStorage.setItem("token", tokenData);
@@ -66,7 +65,6 @@ export function AuthProvider({ children }) {
   const logout = () => {
     setUser(null);
     setToken(null);
-
     localStorage.removeItem("user");
     localStorage.removeItem("token");
   };

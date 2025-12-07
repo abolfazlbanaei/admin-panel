@@ -1,11 +1,13 @@
+import React from "react";
 import styles from "./Footer.module.css";
 
-function Footer() {
+export default function Footer() {
   return (
     <footer className={styles.footer}>
-      © 2025 — Created by Abolfazl Banaei
+      <div className={styles.inner}>
+        <div>© {new Date().getFullYear()} — فروشگاه شما</div>
+        <div className={styles.rights}>تمامی حقوق محفوظ است</div>
+      </div>
     </footer>
   );
 }
-
-export default Footer;
