@@ -29,13 +29,10 @@ function RegisterPage() {
         password: values.password,
       });
 
-      const { token, user } = res.data;
-
-      localStorage.setItem("token", token);
-      localStorage.setItem("user", JSON.stringify(user));
+      console.log(res.data);
 
       setStatusMessage("ثبت‌نام با موفقیت انجام شد ✔");
-      navigate("/dashboard");
+      navigate("/login");
       
     } catch (error) {
       setStatusMessage(
